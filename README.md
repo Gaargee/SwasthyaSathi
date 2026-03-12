@@ -1,3 +1,7 @@
+![React](https://img.shields.io/badge/Frontend-React-blue)
+![Vite](https://img.shields.io/badge/Build-Vite-purple)
+![Deployment](https://img.shields.io/badge/Deployment-Vercel-black)
+
 # SwasthyaSathi
 AI-Powered Support Platform for Rural Healthcare Workers
 
